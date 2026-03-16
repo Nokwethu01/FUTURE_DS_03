@@ -8,8 +8,6 @@ This project performs an exploratory data analysis (EDA) on a bank marketing dat
 * **Call Quality:** There is a strong positive correlation between call duration and success. Longer, more informative conversations are significantly more likely to lead to a "yes."
 * **Seasonality:** Conversion rates peak in March, September, October, and December, suggesting that the bank's marketing efforts are most effective during these months.
 
-## Visualizations
-![Bank Marketing Analysis Dashboard](image for task 2.png
 
 ## Recommendations for Marketing Strategy
 1. **Segmented Outreach:** Shift focus away from "blue-collar" job categories and reallocate resources toward "students" and "retired" segments, where conversion rates are currently double or triple the average.
